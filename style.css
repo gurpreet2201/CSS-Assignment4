@@ -1,0 +1,170 @@
+.offer{
+    background-image: linear-gradient( to right, #ff0000 , green , purple);
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+.home{
+    background-color: skyblue;
+    border: 2px solid red;
+    width: 900px;
+    justify-content: center;
+    display: flex;
+    margin-left: 270px;
+    border-radius: 20px;
+    
+}
+.home ul {
+    font-weight: bold;
+}
+.lorem{
+    display: flex;
+    gap: 3%;
+    background-color: chartreuse;
+    margin-top: 30px;
+    height: 230px;
+    border-radius: 20px;
+    border: 2px solid black;
+
+}
+.lorem .lorem-1{
+    
+    border: 2px solid black;
+    display: flex;
+    align-items: last baseline;
+    text-align: center;
+    font-weight: bolder;
+    font-size: large;
+    height: 100px;
+    margin-left: 20px;
+    border-radius: 10px;
+    width: 450px;
+    
+}
+.lorem .lorem-2{
+    border: 2px solid black;
+    display: flex;
+    align-items: last baseline;
+    text-align: center;
+    font-weight: bolder;
+    font-size: large;
+    height: 100px;
+    flex-direction: row;
+    border-radius: 10px;
+    width: 450px;
+}
+.lorem .lorem-3{
+    width: 450px;
+    border: 2px solid black;
+    display: flex;
+    align-items: last baseline;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 19px;
+    height: 100px;
+    border-radius: 20px;  
+}
+.lorem .lorem-4{
+    width: 450px;
+    border: 2px solid black;
+    display: flex;
+    align-items: last baseline;
+    position: absolute;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 19px;
+    height: 100px;
+    border-radius: 20px;  
+    margin-top: 120px;
+    margin-left: 520px;
+    
+}
+.performer{
+    background-image: linear-gradient(to right, brown , skyblue, red);
+}
+.name{
+    background-image: radial-gradient(red, skyblue, green );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 220px;
+    height: 250px;
+}
+.name-1{
+    background-color: yellowgreen;
+    width: 180px;
+    height: 150px;
+    text-align: center;
+    text-decoration: underline;
+    border-radius: 10px;
+    font-weight: bold;
+    border: 2px solid red;
+    color: brown;
+    
+}
+.career{
+    border: 5px solid black;
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 5px;
+    row-gap: 5px;
+}
+.career .h1{
+    text-align: center;
+    grid-column: 1/5;
+    background-color: thistle;
+    color: whitesmoke;
+}
+.career .box-1{
+    background-color: crimson;
+    color: whitesmoke;
+    width: 360px;
+    height: 120px;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.career .box-2{
+        background-color: violet;
+    color: whitesmoke;
+    width: 360px;
+    height: 120px;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.career .box-3{
+    background-color: darkblue;
+    color: whitesmoke;
+    width: 360px;
+    height: 120px;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.career .box-4{
+    background-color: black;
+     color: whitesmoke;
+     width: 150px;
+     height: 200px;
+     text-decoration: underline;
+     grid-column-start: 4;
+     grid-row: 2/8;
+}
+.career .box-5{
+    height: 100px;
+    color: white;
+    background-color: orange;
+    grid-column: 1 / 4;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px;
+}
+.last{
+    background-color: gold;
+    text-align: center;
+    grid-column: 1/5;
+}
